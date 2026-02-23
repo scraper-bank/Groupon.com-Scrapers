@@ -1,0 +1,232 @@
+{
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.groupon.com/"
+    },
+    {
+      "name": "All Deals",
+      "url": "https://www.groupon.com/search"
+    }
+  ],
+  "pagination": {
+    "currentPage": 1,
+    "hasNextPage": true,
+    "hasPreviousPage": false,
+    "nextPageUrl": null,
+    "previousPageUrl": null,
+    "totalPages": 4
+  },
+  "products": [
+    {
+      "additionalImages": [
+        {
+          "altText": "Costway 3 PCS Patio Rattan Rocking Chair Bistro Set Armrest Cushion Table",
+          "url": "https://img.grouponcdn.com/stores/3vFiefHX2skGrVJqxJhWMbb2cmr/storespi30412452-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 4,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Costway 3 PCS Patio Rattan Rocking Chair Bistro Set Armrest Cushion Table",
+          "url": "https://img.grouponcdn.com/stores/wK2uVpVPB27mimAjkdSUkC1L7Jn/storespi30412451-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "name": "Costway 3 PCS Patio Rattan Rocking Chair Bistro Set Armrest Cushion Table",
+      "preDiscountPrice": 229,
+      "price": 129.99,
+      "productId": "4865997a-7898-4993-9964-47f3c6154b17",
+      "promotions": [
+        {
+          "description": "Save $99.01",
+          "discountPercentage": 43,
+          "type": "discount"
+        }
+      ],
+      "seller": {
+        "name": "Costway"
+      },
+      "url": "https://www.groupon.com/deals/gg-mp-costway-3-pcs-patio-rattan-rocking-chair-bistro-set-armrest-cushion-table"
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Costway Three-Piece Rattan-Effect Patio Furniture Set",
+          "url": "https://img.grouponcdn.com/stores/XdhJL1iWmLhSVZz4PAp8HBAPkfg/storespi30412005-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4.2,
+        "reviewCount": 23,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Costway Three-Piece Rattan-Effect Patio Furniture Set",
+          "url": "https://img.grouponcdn.com/stores/4Gz6VELbE65qX4mGYeZuKHjciu1y/storespi30412004-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "name": "Costway Three-Piece Rattan-Effect Patio Furniture Set",
+      "preDiscountPrice": 319,
+      "price": 169.99,
+      "productId": "83ec9f53-cc62-4845-b88a-2278c35d04a5",
+      "promotions": [
+        {
+          "description": "Save $149.01",
+          "discountPercentage": 47,
+          "type": "discount"
+        }
+      ],
+      "seller": {
+        "name": "Costway"
+      },
+      "url": "https://www.groupon.com/deals/gg-mp-costway-3pcs-patio-rattan-furniture-set-cushioned-conversation-set"
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Nestl 4 Piece Patio Furniture Wicker Conversation Set",
+          "url": "https://img.grouponcdn.com/stores/3GVhp7XX1kYfWbNB3frUFW3Sacs8/storesoi54158127-4240x2544/v1/t2001x1212.webp"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 5,
+        "reviewCount": 3,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "Cozy Array",
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Nestl 4 Piece Patio Furniture Wicker Conversation Set",
+          "url": "https://img.grouponcdn.com/stores/XPkxCBYeb9rFj9Ytj9PtJEiqd5F/storespi30464457-4240x2544/v1/t2001x1212.webp"
+        }
+      ],
+      "name": "Nestl 4 Piece Patio Furniture Wicker Conversation Set",
+      "preDiscountPrice": 159.99,
+      "price": 149.99,
+      "productId": "d8d61061-1367-45cd-a352-8a2c805d9c46",
+      "promotions": [
+        {
+          "description": "Save $10",
+          "discountPercentage": 6,
+          "type": "discount"
+        }
+      ],
+      "seller": {
+        "name": "Cozy Array"
+      },
+      "url": "https://www.groupon.com/deals/gg-mp-nestl-4-piece-patio-furniture-wicker-conversation-set"
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "Costway Outdoor Round Sofa Daybed-Black,Retractable Canopy,Patio Furniture",
+          "url": "https://img.grouponcdn.com/stores/2C6R5MGh2GrDmB9nrXsAmpnYQ6ku/storesoi19755089-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "aggregateRating": null,
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "Costway Outdoor Round Sofa Daybed-Black,Retractable Canopy,Patio Furniture",
+          "url": "https://img.grouponcdn.com/stores/27kJ3M2LMfxVcaChXtwei35FoJYA/storesoi19755097-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "name": "Costway Outdoor Round Sofa Daybed-Black,Retractable Canopy,Patio Furniture",
+      "preDiscountPrice": 999.99,
+      "price": 459.99,
+      "productId": "1b0ec00a-0167-4b68-80b6-d76caf8d1eaa",
+      "promotions": [
+        {
+          "description": "Save $540",
+          "discountPercentage": 54,
+          "type": "discount"
+        }
+      ],
+      "seller": {
+        "name": "Costway"
+      },
+      "url": "https://www.groupon.com/deals/gs-costway-outdoor-patio-sofa-furniture-round-retractable-canopy-daybed-1"
+    },
+    {
+      "additionalImages": [
+        {
+          "altText": "9PCS Costway Patio Rattan Furniture Set Fire Pit Space-saving W/ Cover Cushion",
+          "url": "https://img.grouponcdn.com/stores/2eLQSVQozJDhQSt17vUUVqD5Ceip/storespi29942991-3333x2000/v1/t2001x1212.webp"
+        }
+      ],
+      "aggregateRating": {
+        "bestRating": 5,
+        "ratingValue": 4,
+        "reviewCount": 5,
+        "worstRating": 1
+      },
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "images": [
+        {
+          "altText": "9PCS Costway Patio Rattan Furniture Set Fire Pit Space-saving W/ Cover Cushion",
+          "url": "https://img.grouponcdn.com/stores/3zjHXXjTfrmgS5Qd77yky5EDLHs9/storespi29942990-2000x1200/v1/t2001x1212.webp"
+        }
+      ],
+      "name": "9PCS Costway Patio Rattan Furniture Set Fire Pit Space-saving W/ Cover Cushion",
+      "preDiscountPrice": 1679.99,
+      "price": 1009.95,
+      "productId": "d3c0df9f-2462-4621-af42-aceeee84f89e",
+      "promotions": [
+        {
+          "description": "Save $670.04",
+          "discountPercentage": 40,
+          "type": "discount"
+        }
+      ],
+      "seller": {
+        "name": "Costway"
+      },
+      "url": "https://www.groupon.com/deals/gg-mp-costway-9pcs-patio-rattan-furniture-set-fire-pit-space-saving-w-cover-cushion"
+    }
+  ],
+  "relatedSearches": [
+    {
+      "searchTerm": "bedding sets",
+      "url": "https://www.groupon.com/search?query=bedding+sets"
+    },
+    {
+      "searchTerm": "sofa",
+      "url": "https://www.groupon.com/search?query=sofa"
+    },
+    {
+      "searchTerm": "full set",
+      "url": "https://www.groupon.com/search?query=full+set"
+    },
+    {
+      "searchTerm": "luggage sets",
+      "url": "https://www.groupon.com/search?query=luggage+sets"
+    }
+  ],
+  "searchMetadata": {
+    "query": "sofa sets",
+    "resultsDisplayed": 33,
+    "searchType": "keyword",
+    "searchUrl": "https://www.groupon.com/search?query=sofa+sets",
+    "totalResults": 33
+  }
+}

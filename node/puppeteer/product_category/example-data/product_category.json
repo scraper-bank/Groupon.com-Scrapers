@@ -1,0 +1,203 @@
+{
+  "appliedFilters": [
+    {
+      "filterName": "category",
+      "filterValue": "Outdoor Décor"
+    }
+  ],
+  "bannerImage": "https://img.grouponcdn.com/message-service/AgVTVEpaJEeG1wXFUGQ5Vd/47-2400x240/v1/t2001x1212",
+  "breadcrumbs": [
+    {
+      "name": "Home",
+      "url": "https://www.groupon.com/"
+    },
+    {
+      "name": "Goods",
+      "url": "https://www.groupon.com/goods"
+    },
+    {
+      "name": "For the Home",
+      "url": "https://www.groupon.com/goods/for-the-home"
+    },
+    {
+      "name": "Outdoor Décor",
+      "url": "https://www.groupon.com/goods/v1-outdoor-garden-decor"
+    }
+  ],
+  "categoryId": "94453f0f-a048-4ef2-adf5-b3b99dfbf761",
+  "categoryName": "Outdoor Décor",
+  "categoryUrl": "https://www.groupon.com/goods/v1-outdoor-garden-decor",
+  "description": "Looking to save on Outdoor Décor? Find the best deals and discounts on your favorite products at Groupon. ",
+  "pagination": {
+    "currentPage": 1,
+    "nextPageUrl": null,
+    "prevPageUrl": null,
+    "resultsPerPage": 9,
+    "totalPages": null,
+    "totalResults": 93
+  },
+  "products": [
+    {
+      "availability": "in_stock",
+      "brand": "iMountek",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/2Tof7TsySmW6WjqMfb3bw2se4pJd/storespi29929403-1400x840/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "SolarEK 32-LED Solar Landscape Spotlights Solar Security Wall Lights",
+      "preDiscountPrice": 45.99,
+      "price": 15.99,
+      "productId": "0fa18520-5c2f-4906-b15b-12ce224613d7",
+      "rating": 4.6,
+      "reviewCount": 98,
+      "url": "https://www.groupon.com/deals/gg-mp-solarek-32-led-solar-landscape-spotlights-ip65-waterproof-auto-on-off"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/deal/YVwRNBtHFDWoQTxFLQhqLq/4A-2000x1200/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "9ft. Patio Umbrella Solar LED Lights Steel Tilt with Crank",
+      "preDiscountPrice": 129,
+      "price": 74.99,
+      "productId": "f1ab3cb1-9b96-4940-af71-6581578d550b",
+      "rating": 4.4,
+      "reviewCount": 288,
+      "url": "https://www.groupon.com/deals/gs-costway-9ft-patio-solar-umbrella-led-patio-steel-tilt-w-crank-tan"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "WANGO",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/2C7jLRxbXTTcaiyZq63RBb35HutP/storespi28866243-4200x2520/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Solar Sunflower Lights - Garden Stake LED Lights for Yard or Pathway (2-8 Pack)",
+      "preDiscountPrice": 69.99,
+      "price": 13.49,
+      "productId": "38d46e61-f60a-496e-bb4f-2b6ca74c2e6f",
+      "rating": 4.5,
+      "reviewCount": 406,
+      "url": "https://www.groupon.com/deals/gg-mp-solar-lights-solar-sunflower-lights-sunflower-garden-stake-light-2-6-8-pack"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "iMountek",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/2Gjv2P1BBjJVVRJyCiNNRTByyfMM/storespi30413515-1400x840/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "NewHome Cushioned-Egg Chair",
+      "preDiscountPrice": 65.33,
+      "price": 17.99,
+      "productId": "467a435d-232d-4912-a7c3-4a5f5a9bd8ec",
+      "rating": 2.6,
+      "reviewCount": 14,
+      "url": "https://www.groupon.com/deals/gg-mp-newhome-egg-chair-cushion-hanging-basket-seat-cushion-egg-swing-chair-pad"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "SGDL Holdings Inc",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/4DruP87ydyE4RdVFV3MCgTJ48674/storespi26919445-1400x840/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "72 ft 200 LED Solar String Light Modes Fairy Waterproof for Festival Outside",
+      "preDiscountPrice": 69.99,
+      "price": 7.99,
+      "productId": "a15b797f-05c7-4cf2-8fb1-822c9400879a",
+      "rating": 4.4,
+      "reviewCount": 86,
+      "url": "https://www.groupon.com/deals/gg-mp-72-ft-200-led-solar-string-light-modes-fairy-waterproof-for-festival-outside"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "ITBELONGS2U INC",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/2Jxz33sTvBgLG13jgqPGaSmZowG4/storespi29496173-1400x840/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "LED Solar Power Bird Star Wind Chime Lights Yard Garden Colorful Lamp Decor",
+      "preDiscountPrice": 30,
+      "price": 5.99,
+      "productId": "a3e817b4-330e-45dc-978f-d8e8292396c8",
+      "rating": 4.4,
+      "reviewCount": 71,
+      "url": "https://www.groupon.com/deals/gg-mp-led-solar-power-bird-star-wind-chime-lights-yard-garden-colorful-lamp-decor"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/domBie978nPuMeTVgDDVF3T4Wxj/storespi29574407-2000x1200/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "15FT Double-Sided Twin Patio Umbrella Sun Shade Outdoor Crank Market",
+      "preDiscountPrice": 239,
+      "price": 104.99,
+      "productId": "76549934-e78e-4ae6-9c58-cb24cfb41c07",
+      "rating": 4.5,
+      "reviewCount": 67,
+      "url": "https://www.groupon.com/deals/gg-mp-15ft-double-sided-twin-patio-umbrella-sun-shade-outdoor-crank-market"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "SIXTY SHADES OF GREY INC.",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/hWiujHQS54AZsAGUAP6KrP6Znox/storespi29969510-1400x840/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Meteor Shower Rain Drop Icicle Falling String LED Lights for Christmas",
+      "preDiscountPrice": 20.99,
+      "price": 5.99,
+      "productId": "bc975eb3-8107-4274-8604-7070d9bfa85f",
+      "rating": 4.3,
+      "reviewCount": 88,
+      "url": "https://www.groupon.com/deals/gg-mp-meteor-shower-rain-drop-icicle-falling-string-lights-for-thanksgiving-xmas-decor"
+    },
+    {
+      "availability": "in_stock",
+      "brand": "Costway",
+      "currency": "USD",
+      "image": "https://img.grouponcdn.com/stores/2wYZtPCiEjANar6GDhWqmY/storespi30526145-1600x960/v1/t2001x1212.webp",
+      "isPrime": false,
+      "isSponsored": false,
+      "name": "Costway Propane Fire Pit Table with Metal Slatted Tabletop & Steel Burner",
+      "preDiscountPrice": 269.99,
+      "price": 267.95,
+      "productId": "95a14696-63d7-4e12-9a84-b3c9abebfe49",
+      "rating": 5,
+      "reviewCount": 1,
+      "url": "https://www.groupon.com/deals/gg-mp-costway-propane-fire-pit-table-with-metal-slatted-tabletop-steel-burner"
+    }
+  ],
+  "subcategories": [
+    {
+      "name": "Lighting",
+      "productCount": 55,
+      "url": "https://www.groupon.com/goods/v1-outdoor-lighting"
+    },
+    {
+      "name": "Umbrellas & Shade",
+      "productCount": 8,
+      "url": "https://www.groupon.com/goods/outdoor-umbrellas-and-shade"
+    },
+    {
+      "name": "Doormats, Flags & Wind Chimes",
+      "productCount": 6,
+      "url": "https://www.groupon.com/goods/doormats-flags-and-wind-chimes"
+    },
+    {
+      "name": "Sculptures & Statues",
+      "productCount": 2,
+      "url": "https://www.groupon.com/goods/outdoor-sculptures-and-statues"
+    },
+    {
+      "name": "Pillows, Cushions & Curtains",
+      "productCount": 3,
+      "url": "https://www.groupon.com/goods/outdoor-pillows-cushions-and-curtains"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "aggregateRating": {
+    "bestRating": 5,
+    "ratingValue": 5,
+    "reviewCount": 1,
+    "worstRating": 5
+  },
+  "availability": "in_stock",
+  "brand": "CityLove",
+  "category": "Bars & Barstools",
+  "currency": "USD",
+  "description": "Product Features The bar stool is made of sliver metal and fabric, woven to create a very eye-catching design. Perfect for restaurants, kitchens, cafes, offices, bars, exhibitions, or any other decor theme, it fits your space and your home more seamlessly so you can create a fun and original atmosphere. Seat Height Adjustable: Adjustable height makes these round bar stools with comfortable footrests ideal for kitchen island overhangs or standard bar tops, and can be rotated 360 degrees to switch orientations freely to meet the needs of different groups of people. The bar chair features a sturdy metal frame capable of supporting up to 250 pounds. The comfortable cushion is made of a high-density sponge, which provides you with a more comfortable sitting position. Besides, there is a black anti-skid rubber ring on the bottom to protect the floor. comfortable Seat & Easy Assembly: These modern low-back high chairs provide a comfortable place to sit and relax in your favorite space. This bar chair requires simple assembly, which takes about 15 minutes, including all hardware kits and instructions.",
+  "features": [
+    "Assembly Required?: Y",
+    "Fabric/Material: Fabric",
+    "Weight Capacity: 300lbs"
+  ],
+  "images": [
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Primary Image",
+      "url": "https://img.grouponcdn.com/stores/3BB8hSmKaFhfnj2dXuZp73yXGRKm/storespi30430920-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs Grey",
+      "url": "https://img.grouponcdn.com/stores/2YyUrboQAFj62TnZ1HLhTUCN63nv/storespi30430895-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/4FJWrecUf4CdTJKR95hTdoRJ7Usf/storespi30430896-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/2iZv8ee1Fm2CNDpWSM3TuNGFCX8u/storespi30430897-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/3LysowfGUKFkn4FqhQHAKccS3BoC/storespi30430898-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/2ZysUaBujaHgEVQ1o68qV8dV61hS/storespi30430899-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/44B76pTni1SC3YKxdnggx7e5cztQ/storespi30430900-3333x2000/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/3rqHBCmM3ovQcvHiDJ4fsnyAQvWw/storesoi54071499-1000x600/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/tBQJWfwsTcnT18pWsTqxuerS1dY/storesoi54232296-1000x600/v1/t2100x1260.webp"
+    },
+    {
+      "alt_text": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs - Second Medium",
+      "url": "https://img.grouponcdn.com/stores/3QQyqjFUDuQVfCfX5jbgAJYLWyyW/storesoi54232297-1000x600/v1/t2100x1260.webp"
+    }
+  ],
+  "name": "Set of 2 Fabric cover Swivel Bar Stools Adjustable Counter Height Bar Chairs",
+  "preDiscountPrice": 150.33,
+  "price": 135.99,
+  "productId": "c29df1fd-e676-41bd-b87a-37b7789fbc84",
+  "reviews": [],
+  "seller": {
+    "name": "CityLove",
+    "rating": 5,
+    "url": null
+  },
+  "serialNumbers": [
+    {
+      "type": "SKU",
+      "value": "f31f2cb6-722d-4c70-951f-8ec0deb3195f"
+    }
+  ],
+  "specifications": [
+    {
+      "key": "Assembly Required?",
+      "value": "Y"
+    },
+    {
+      "key": "Home Fabric/Material",
+      "value": "Fabric"
+    },
+    {
+      "key": "Furniture Weight Capacity",
+      "value": "300lbs"
+    },
+    {
+      "key": "Dimensions",
+      "value": "35.04 inches (H) x 18.7 inches (W) x 21.06 inches (L)"
+    },
+    {
+      "key": "Weight",
+      "value": "39.02 pounds"
+    }
+  ],
+  "url": "https://www.groupon.com/deals/gg-mp-set-of-2-fabric-cover-swivel-bar-stools-adjustable-counter-height-bar-chairs",
+  "videos": []
+}
